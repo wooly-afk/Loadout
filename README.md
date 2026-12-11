@@ -62,7 +62,7 @@ Windows **Settings → Apps → Loadout → Uninstall**.
 
 - **Everything stays on your PC.** Settings, wishlist, price history, library scan and play sessions are stored in `%LOCALAPPDATA%\Loadout`. Your Steam ID and any API keys are kept in Windows Credential Manager.
 - **No accounts, no analytics, no tracking.** Nothing is sent to the developer.
-- **Where Loadout connects:** Steam (store, community pages and the Web API), IsThereAnyDeal for prices, GitHub to check for updates, the news sites you switch on, GamerPower for free games, Microsoft's Game Pass catalog, the graphics driver makers' pages when you check for a driver, and Cloudflare's speed test servers when you run a speed test.
+- **Where Loadout connects:** Steam (store, community pages and the Web API), IsThereAnyDeal for prices, GitHub to check for updates, the news sites you switch on, GamerPower for free games, Microsoft's Game Pass catalog, the graphics driver makers' pages when you check for a driver, Cloudflare's speed test servers when you run a speed test, and, only while you have connection monitoring switched on, a tiny ping once a second to your router, Cloudflare (1.1.1.1) and Google (8.8.8.8).
 - **Steam is read-only.** Loadout never asks for your Steam password. A public Steam profile needs no key. For a private profile you can add your own Steam Web API key under Advanced.
 
 ## Getting help
