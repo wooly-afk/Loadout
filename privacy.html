@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy | Loadout</title>
+<meta name="description" content="Loadout keeps everything on your PC. No accounts, analytics or tracking. This page lists every service the app connects to.">
+<link rel="canonical" href="https://wooly-afk.github.io/Loadout/privacy.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+  <a class="brand" href="./" aria-label="Loadout home"><img src="logo.svg" alt="Loadout" width="140" height="34"></a>
+  <nav class="main" aria-label="Main"><a href="./#features">Features</a><a href="./#install">Install</a><a href="privacy.html" aria-current="page">Privacy</a><a href="about.html">About</a></nav>
+</div></header>
+
+<main id="main" class="wrap doc">
+  <h1>Privacy policy</h1>
+  <p class="updated">Applies to the Loadout app and to this website.</p>
+
+  <p>Loadout is a desktop app that runs on your own PC. It has no accounts of its own, no analytics and no tracking, and it does not send your data to the person who makes it.</p>
+
+  <h2>What is stored, and where</h2>
+  <ul>
+    <li><strong>On your PC only.</strong> Your settings, wishlist, price targets, cached prices, release data, game sessions and library are kept in a local database in <code>%LOCALAPPDATA%\Loadout</code>.</li>
+    <li><strong>Keys and secrets</strong> you enter, such as a Steam Web API key, are stored in Windows Credential Manager, not in a file. Unlinking Steam removes them and clears the cached library and wishlist.</li>
+    <li><strong>The log file</strong> in the same folder holds error messages and is kept under 1 MB. It stays on your PC unless you choose to copy it.</li>
+  </ul>
+
+  <h2>What the app connects to</h2>
+  <p>To do its job, the app contacts the services below. Like any internet request, each one sees your IP address and the request itself. Loadout adds nothing else about you.</p>
+  <table>
+    <thead><tr><th>Service</th><th>Why</th><th>What is sent</th></tr></thead>
+    <tbody>
+      <tr><td>Steam (store and Web API)</td><td>Releases, game details, player counts, requirements, and, if you link it, your library, wishlist and friends</td><td>Game ids, your region, and your Steam ID if you link your account</td></tr>
+      <tr><td>IsThereAnyDeal</td><td>Prices, price history and deals</td><td>Game ids and your region. The app uses its own built-in key unless you enter your own</td></tr>
+      <tr><td>GOG</td><td>Upcoming releases</td><td>Your region</td></tr>
+      <tr><td>GitHub</td><td>Checking for a newer version and downloading it</td><td>A request for the latest release</td></tr>
+      <tr><td>News sites you switch on</td><td>Reading each site's public feed</td><td>Nothing beyond the request</td></tr>
+      <tr><td>GamerPower</td><td>Free-to-keep games</td><td>Nothing beyond the request</td></tr>
+      <tr><td>Microsoft Store catalogue</td><td>PC Game Pass lists</td><td>Nothing beyond the request</td></tr>
+      <tr><td>Graphics driver makers</td><td>Checking for a newer driver (can be switched off)</td><td>Nothing beyond the request</td></tr>
+      <tr><td>Cloudflare speed test</td><td>Only when you press <em>Run speed test</em></td><td>Test traffic</td></tr>
+    </tbody>
+  </table>
+  <p>Loadout does not sell, share or upload your library, wishlist, hardware details or play history to anyone.</p>
+
+  <h2>Diagnostics</h2>
+  <p>If you choose <em>Copy diagnostics</em> in Settings, the app puts a text report on your clipboard. It lists software versions, your graphics card and processor names, and whether accounts are linked, with SteamIDs, long keys and your Windows and PC names removed. Nothing is sent. You decide whether to paste it into a bug report.</p>
+
+  <h2>This website</h2>
+  <p>This site is hosted on GitHub Pages. It has no cookies, no analytics and no advertising. The download button asks GitHub for the latest release so it can show the current version. GitHub may keep its own server logs, described in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+  <h2>Links to other sites</h2>
+  <p>The app and this site link to stores and other sites. They have their own privacy policies. If Loadout ever uses affiliate links, they will be labelled, as explained in the <a href="affiliate-disclosure.html">affiliate disclosure</a>.</p>
+
+  <h2>Changes and questions</h2>
+  <p>If this policy changes, the date and the change will be recorded in the project's release notes. Questions can be asked through the <a href="about.html#contact">contact options</a>.</p>
+</main>
+
+<footer class="site"><div class="wrap"><div class="cols">
+  <div><p><strong>Loadout</strong>, a free Windows app. Independent project.</p><p>Not affiliated with Valve, Steam, GOG, Epic Games, Loaded or any other store or publisher.</p></div>
+  <div><p><a href="privacy.html">Privacy</a> · <a href="affiliate-disclosure.html">Affiliate disclosure</a> · <a href="about.html">About and contact</a></p><p><a href="https://github.com/wooly-afk/Loadout">GitHub</a></p></div>
+</div></div></footer>
+</body>
+</html>

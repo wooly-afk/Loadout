@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wooly-afk.github.io/Loadout/sitemap.xml
